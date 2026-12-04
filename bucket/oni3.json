@@ -1,16 +1,16 @@
 {
-    "version": "0.8.3",
+    "version": "0.8.4",
     "description": "Oni3 - AI Agent TUI with tools, MCP and ACP support, built on CloudWeGo Eino",
     "homepage": "https://github.com/tk103331/oni3",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/tk103331/oni3/releases/download/v0.8.3/oni3_0.8.3_windows_amd64.zip",
-            "hash": "6530cb7620ed33456987faa6c2d81d7236b3b8f67928d82d187ed7a1dadbcb83"
+            "url": "https://github.com/tk103331/oni3/releases/download/v0.8.4/oni3_0.8.4_windows_amd64.zip",
+            "hash": "e95451ba615b429f28eed7db597945833474997fbd502480d237deb61c739ce4"
         },
         "arm64": {
-            "url": "https://github.com/tk103331/oni3/releases/download/v0.8.3/oni3_0.8.3_windows_arm64.zip",
-            "hash": "44e51887c45fbe86ab0a306053d1e10e1ccadacdb04e17721f888126c4db5e62"
+            "url": "https://github.com/tk103331/oni3/releases/download/v0.8.4/oni3_0.8.4_windows_arm64.zip",
+            "hash": "051ca43f16eadb295beb31472181ac14689909ec1bcd084c7b9cdcb3141b0d39"
         }
     },
     "bin": "oni3.exe",
